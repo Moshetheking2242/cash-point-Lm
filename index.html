@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CashPoint</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>CashPoint</h1>
+  <p>שליטה חכמה בכסף שלך</p>
+  <a href="#signup" class="btn">התחל עכשיו</a>
+</header>
+
+<section class="demo-banner">
+  ⚠️ גרסת דמו – ללא חיוב
+</section>
+
+<section class="section">
+  <h2>מה זה CashPoint?</h2>
+  <p>מערכת חכמה לניהול כספים ותזרים.</p>
+</section>
+
+<section class="section gray">
+  <h2>מסלולים</h2>
+  <div class="grid">
+    <div class="card">Starter – ₪49</div>
+    <div class="card highlight">Pro – ₪99</div>
+    <div class="card">Business – ₪199</div>
+  </div>
+</section>
+
+<section class="section" id="signup">
+  <h2>הרשמה (דמו)</h2>
+  <form onsubmit="registerUser(event)">
+    <input id="name" placeholder="שם מלא" required>
+    <input id="email" type="email" placeholder="אימייל" required>
+    <select id="plan">
+      <option>Starter</option>
+      <option>Pro</option>
+      <option>Business</option>
+    </select>
+    <button class="btn">הרשמה</button>
+  </form>
+</section>
+
+<footer>© 2026 CashPoint</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

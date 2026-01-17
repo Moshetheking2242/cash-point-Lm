@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>CashPoint Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="section">
+<h2>ניהול נרשמים</h2>
+
+<button onclick="clearUsers()">נקה מאגר</button>
+
+<table border="1" width="100%" style="margin-top:20px">
+<thead>
+<tr><th>שם</th><th>אימייל</th><th>מסלול</th><th>תאריך</th></tr>
+</thead>
+<tbody id="list"></tbody>
+</table>
+</section>
+
+<script>
+const list = document.getElementById("list");
+const users = JSON.parse(localStorage.getItem("cashpoint_users")) || [];
+users.forEach(u=>{
+  list.innerHTML += `<tr>
+    <td>${u.name}</td>
+    <td>${u.email}</td>
+    <td>${u.plan}</td>
+    <td>${u.date}</td>
+  </tr>`;
+});
+
+function clearUsers(){
+  if(confirm("למחוק הכל?")){
+    localStorage.removeItem("cashpoint_users");
+    location.reload();
+  }
+}
+</script>
+
+</body>
+</html>
